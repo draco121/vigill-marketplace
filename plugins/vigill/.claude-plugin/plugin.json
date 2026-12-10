@@ -1,0 +1,29 @@
+{
+  "author": {
+    "name": "vigill"
+  },
+  "description": "Memory for coding agents: vigill records your Claude Code sessions, learns notes from them, and briefs each new session. Needs the vigill client on the machine.",
+  "homepage": "https://vigill-web.fly.dev",
+  "keywords": [
+    "memory",
+    "context",
+    "notes",
+    "sessions"
+  ],
+  "license": "Proprietary",
+  "mcpServers": {
+    "vigill": {
+      "command": "vigill",
+      "args": [
+        "mcp"
+      ]
+    }
+  },
+  "name": "vigill",
+  "network": {
+    "hosts": [
+      "vigill-staging.fly.dev"
+    ]
+  },
+  "version": "0.1.0"
+}

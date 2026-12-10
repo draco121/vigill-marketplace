@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "description": "The vigill plugin for Claude Code: memory that briefs each new session."
+  },
+  "name": "vigill",
+  "owner": {
+    "name": "vigill"
+  },
+  "plugins": [
+    {
+      "name": "vigill",
+      "source": "./plugins/vigill",
+      "description": "Memory for coding agents: vigill records your Claude Code sessions, learns notes from them, and briefs each new session. Needs the vigill client on the machine.",
+      "version": "0.1.0"
+    }
+  ]
+}
