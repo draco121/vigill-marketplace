@@ -3,7 +3,7 @@
     "name": "vigill"
   },
   "description": "Memory for coding agents: vigill records your Claude Code sessions, learns notes from them, and briefs each new session. Needs the vigill client on the machine.",
-  "homepage": "https://vigill-web.fly.dev",
+  "homepage": "https://vigill.dev",
   "keywords": [
     "memory",
     "context",
@@ -22,6 +22,7 @@
   "name": "vigill",
   "network": {
     "hosts": [
+      "api.vigill.dev",
       "vigill-staging.fly.dev"
     ]
   },

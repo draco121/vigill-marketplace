@@ -80,7 +80,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "if command -v vigill-hook \u003e/dev/null 2\u003e\u00261; then exec vigill-hook; else echo \"vigill is not installed on this machine, so it records and recalls nothing here. Install: https://vigill-web.fly.dev/docs/install-claude-code\" \u003e\u00262; exit 0; fi",
+            "command": "if command -v vigill-hook \u003e/dev/null 2\u003e\u00261; then exec vigill-hook; else echo \"vigill is not installed on this machine, so it records and recalls nothing here. Install: https://vigill.dev/docs/install-claude-code\" \u003e\u00262; exit 0; fi",
             "timeout": 5
           }
         ]

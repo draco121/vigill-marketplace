@@ -14,12 +14,12 @@ This plugin connects Claude Code to the vigill client on your machine:
 ## Install
 
 1. Install the vigill client and sign in: see
-   https://vigill-web.fly.dev/docs/install. The plugin needs `vigill` and
+   https://vigill.dev/docs/install-claude-code. The plugin needs `vigill` and
    `vigill-hook` on your PATH. Without them the hooks do nothing.
 2. In Claude Code:
 
    ```
-   /plugin marketplace add <this marketplace's git URL>
+   /plugin marketplace add draco121/vigill-marketplace
    /plugin install vigill@vigill
    ```
 
@@ -30,4 +30,4 @@ replace it or stop (`vigill install --replace` replaces without asking).
 ## Privacy
 
 Secrets are replaced with placeholders on your machine before anything is
-uploaded. See https://vigill-web.fly.dev/security.
+uploaded. See https://vigill.dev/security.
